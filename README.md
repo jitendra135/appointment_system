@@ -2,6 +2,11 @@
 
 A simple clinic scheduling app with a React and Vite frontend and a small Node.js API. The API stores appointment data in `server/appointments.json`, which is created locally and excluded from Git.
 
+## Project documentation
+
+- [Appointment Management System presentation](./docs/Appointment%20Managment%20System.pptx)
+- [SE project final report](./docs/SE%20PROJECT%20Final.pdf)
+
 ## GitHub Pages app
 
 The public demo is available at [https://jitendra135.github.io/appointment_system/](https://jitendra135.github.io/appointment_system/). GitHub Actions builds and deploys it whenever changes are pushed to `main`.
